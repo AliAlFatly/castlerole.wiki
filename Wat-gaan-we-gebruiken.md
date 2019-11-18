@@ -4,3 +4,4 @@
 *  Angular
 *  NoSQL
 *  ORM 
+*  JWT token
